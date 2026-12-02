@@ -19,7 +19,7 @@ jobs:
       - name: Install Sbt
         uses: sbt/setup-sbt@v1
       - name: Coursier cache
-        uses: coursier/cache-action@v8
+        uses: coursier/cache-action@v9
       - name: sbt ci-release ${{ github.ref }}
         run: sbt ci-release
         env:
