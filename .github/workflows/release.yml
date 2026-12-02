@@ -15,7 +15,7 @@ jobs:
         uses: actions/setup-java@v6
         with:
           distribution: temurin
-          java-version: 25
+          java-version: 27
       - name: Install Sbt
         uses: sbt/setup-sbt@v1
       - name: Coursier cache
